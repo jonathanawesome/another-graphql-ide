@@ -96,7 +96,7 @@ export const useCodemirror = ({
       viewRef.current = null
     }
     // Mount-only; subsequent prop changes are handled by the effects below.
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- deps would rebuild the view and lose caret, history and scroll
+    // oxlint-disable-next-line react/exhaustive-deps -- deps would rebuild the view and lose caret, history and scroll
   }, [])
 
   // The effects below each skip the mount pass: the view was created with

@@ -155,9 +155,7 @@ export const Resizer = ({
       <div className={resizerStyles.pane} style={firstPaneStyle}>
         {firstPane}
       </div>
-      {/* WAI-ARIA window-splitter: focusable separator with keyboard resize.
-          jsx-a11y does not model focusable separators as interactive. */}
-      {/* eslint-disable-next-line jsx-a11y/no-noninteractive-element-interactions */}
+      {/* WAI-ARIA window-splitter: focusable separator with keyboard resize. */}
       <div
         className={resizerStyles.handle({ orientation, isDragging })}
         role="separator"
@@ -168,7 +166,6 @@ export const Resizer = ({
         aria-valuemin={minSizePercent}
         aria-valuemax={maxSizePercent}
         aria-label="Resize panes"
-        // eslint-disable-next-line jsx-a11y/no-noninteractive-tabindex
         tabIndex={0}
         onMouseDown={handleMouseDown}
         onKeyDown={handleKeyDown}

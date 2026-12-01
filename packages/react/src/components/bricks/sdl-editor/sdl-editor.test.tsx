@@ -12,7 +12,6 @@ import { SdlEditor, type SdlEditorProps } from './sdl-editor'
 
 // CodeMirror's DOM has no roles to query by.
 const viewOf = (root: HTMLElement) => {
-  // eslint-disable-next-line testing-library/no-node-access -- see above
   const dom = root.querySelector<HTMLElement>('.cm-editor')
   const view = dom && EditorView.findFromDOM(dom)
   if (!view) throw new Error('no view')
@@ -77,7 +76,6 @@ describe('SdlEditor', () => {
     const onChange = vi.fn()
     const { view } = await renderEditor({ defaultValue: 'type', onChange })
 
-    // eslint-disable-next-line testing-library/no-node-access -- see above
     expect(view.dom.querySelector('.cm-sdl-message-danger')).not.toBeNull()
     act(() => {
       view.dispatch({ changes: { from: 4, insert: ' A' } })
@@ -173,7 +171,6 @@ describe('SdlEditor', () => {
     })
     const line = view.state.doc.line(3)
 
-    // eslint-disable-next-line testing-library/no-node-access -- see above
     expect(view.dom.querySelector('.cm-sdl-type')?.textContent).toBe('Role')
     expect(foldable(view.state, line.from, line.to)).not.toBeNull()
   })
@@ -197,7 +194,6 @@ describe('SdlEditor', () => {
       from: 10,
       to: 20,
     })
-    // eslint-disable-next-line testing-library/no-node-access -- see above
     expect(view.dom.querySelector('.cm-sdl-type')?.textContent).toBe('A')
     now.mockRestore()
   })

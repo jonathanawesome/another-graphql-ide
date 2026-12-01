@@ -74,7 +74,7 @@ export const useOperationExtensions = (
     })
     view.focus()
     // Keyed on nonce so each request applies once, even to a repeated range.
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- the whole object would re-apply the same selection
+    // oxlint-disable-next-line react/exhaustive-deps -- the whole object would re-apply the same selection
   }, [pendingSelection?.nonce])
 
   return extensions

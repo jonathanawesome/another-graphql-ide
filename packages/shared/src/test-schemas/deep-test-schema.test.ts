@@ -66,7 +66,7 @@ describe('deepTestSchema', () => {
     })
 
     expect(result.errors).toBeUndefined()
-    const { children } = result.data?.root as { children: unknown[] }
-    expect(children).toHaveLength(10)
+    const root = result.data?.root as { children: unknown[] } | undefined
+    expect(root?.children).toHaveLength(10)
   })
 })

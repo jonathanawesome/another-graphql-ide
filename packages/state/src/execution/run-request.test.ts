@@ -14,7 +14,7 @@ const transportOf = (...results: ExecutionResult[]): Transport => ({
 const throwingTransport = (error: unknown): Transport => ({
   execute: () => ({
     [Symbol.asyncIterator]: () => ({
-      // eslint-disable-next-line @typescript-eslint/prefer-promise-reject-errors -- runRequest must survive non-Error throws
+      // oxlint-disable-next-line typescript/prefer-promise-reject-errors -- runRequest must survive non-Error throws
       next: () => Promise.reject(error),
     }),
   }),

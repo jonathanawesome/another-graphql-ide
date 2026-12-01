@@ -42,7 +42,7 @@ export const TreeContainer = ({
 
   // The whole visible tree is one flat list, so expanded descendants are
   // windowed too rather than rendered in full as nested markup.
-  // eslint-disable-next-line react-hooks/incompatible-library
+  // oxlint-disable-next-line react/incompatible-library
   const virtualizer = useVirtualizer({
     count: rows.length,
     getScrollElement: () => parentRef.current,
