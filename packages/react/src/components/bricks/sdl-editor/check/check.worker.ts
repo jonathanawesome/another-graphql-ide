@@ -4,10 +4,12 @@ import { indexContext, type ContextIndex, type SdlName } from './context-index'
 import { diagnoseSdl } from './diagnose-sdl'
 
 export type CheckRequest =
-  { context: string | undefined } | { id: number; text: string }
+  | { context: string | undefined }
+  | { id: number; text: string }
 
 export type CheckReply =
-  { names: SdlName[] } | { id: number; problems: Problem[] }
+  | { names: SdlName[] }
+  | { id: number; problems: Problem[] }
 
 let context: ContextIndex | undefined
 

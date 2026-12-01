@@ -1,7 +1,8 @@
 import JSON5 from 'json5'
 
 export type ParsedVariables =
-  { ok: true; value?: Record<string, unknown> } | { ok: false; message: string }
+  | { ok: true; value?: Record<string, unknown> }
+  | { ok: false; message: string }
 
 // JSON5, not JSON, to match the json5 highlighting the variables editor uses.
 export const parseVariables = (raw: string | undefined): ParsedVariables => {

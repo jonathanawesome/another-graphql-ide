@@ -1,7 +1,13 @@
 import { Kind, parse, type DefinitionNode } from 'graphql'
 
 export type SdlNameKind =
-  'scalar' | 'type' | 'interface' | 'union' | 'enum' | 'input' | 'directive'
+  | 'scalar'
+  | 'type'
+  | 'interface'
+  | 'union'
+  | 'enum'
+  | 'input'
+  | 'directive'
 
 /** A type or directive name. Directives have no `@`. */
 export type SdlName = { name: string; kind: SdlNameKind }

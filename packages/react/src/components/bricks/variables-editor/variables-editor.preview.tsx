@@ -1,6 +1,5 @@
-import { createPreview, type NavPath } from 'react-foundry'
-
 import { AGIProvider } from '@another-graphql-ide/react/state'
+import { createPreview, type NavPath } from 'react-foundry'
 
 import { VariablesEditor } from './variables-editor'
 
