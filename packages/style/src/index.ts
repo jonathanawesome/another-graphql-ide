@@ -4,7 +4,6 @@ export { globalStyle, keyframes, style } from '@vanilla-extract/css'
 
 // Global styles
 import './global-styles.css'
-
 // Fonts
 import './fonts.css'
 

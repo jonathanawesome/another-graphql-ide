@@ -132,7 +132,8 @@ const viewerState = (sdl: string, data: LineData) =>
 
 // Built on first use: a full map costs an extra index of the supergraph.
 let supergraphViewer:
-  { data: Required<LineData>; state: EditorState; hover: number } | undefined
+  | { data: Required<LineData>; state: EditorState; hover: number }
+  | undefined
 const viewer = () => {
   if (!supergraphViewer) {
     const data = makeLineData(largeSupergraph)

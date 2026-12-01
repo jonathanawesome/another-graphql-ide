@@ -1,7 +1,7 @@
 import type { RecipeVariants } from '@another-graphql-ide/style'
 
-import { Icon, type IconNames } from '../../primitives/icon/icon'
 import { IconButton } from '../../primitives/icon-button/icon-button'
+import { Icon, type IconNames } from '../../primitives/icon/icon'
 
 import { inputStyles } from './input.css'
 

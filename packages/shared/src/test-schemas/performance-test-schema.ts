@@ -1,5 +1,5 @@
-/* eslint-disable @typescript-eslint/no-explicit-any */
-/* eslint-disable @typescript-eslint/no-non-null-assertion --
+/* oxlint-disable typescript/no-explicit-any */
+/* oxlint-disable typescript/no-non-null-assertion --
    generated fixture: every array index below is modulo-bounded against an
    array populated immediately above, so it is in range by construction.
    noUncheckedIndexedAccess can't see that. */

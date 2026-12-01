@@ -1,8 +1,8 @@
 import type { RecipeVariants } from '@another-graphql-ide/style'
 
-import { Icon } from '../icon/icon'
 import type { IconButtonProps } from '../icon-button/icon-button'
 import { IconButton } from '../icon-button/icon-button'
+import { Icon } from '../icon/icon'
 
 import { appNavigationItemClass } from './app-navigation-item.css'
 

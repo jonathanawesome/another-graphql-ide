@@ -1,0 +1,9 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  // Options oxlint only reads from the root config. Rules live in
+  // packages/oxlint-config and are applied by each package's own config.
+  "options": {
+    "typeAware": true,
+    "reportUnusedDisableDirectives": "warn"
+  }
+}

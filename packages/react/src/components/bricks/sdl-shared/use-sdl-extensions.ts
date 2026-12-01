@@ -257,7 +257,7 @@ export const useSdlExtensions = (
       }),
     })
     // Keyed on nonce so each request applies once, even to the same coordinate.
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- the whole object would re-apply the same reveal
+    // oxlint-disable-next-line react/exhaustive-deps -- the whole object would re-apply the same reveal
   }, [handlers, reveal?.nonce])
 
   return { extensions, findPanel, card }

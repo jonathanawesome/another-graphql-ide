@@ -6,7 +6,6 @@
     "dev": "foundry dev",
     "build": "foundry build",
     "preview": "foundry preview",
-    "lint": "eslint .",
     "types": "tsc --noEmit"
   },
   "dependencies": {
@@ -18,7 +17,7 @@
     "react-foundry": "catalog:"
   },
   "devDependencies": {
-    "@another-graphql-ide/eslint-config": "workspace:*",
+    "@another-graphql-ide/oxlint-config": "workspace:*",
     "@another-graphql-ide/tsconfig": "workspace:*",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",

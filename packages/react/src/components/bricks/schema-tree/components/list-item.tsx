@@ -1,11 +1,11 @@
 import type { ToggleFieldTarget } from '@another-graphql-ide/state'
 
-import { Icon } from '../../../primitives/icon/icon'
-import { IconButton } from '../../../primitives/icon-button/icon-button'
 import {
   IconButtonGroup,
   type IconButtonGroupProps,
 } from '../../../primitives/icon-button-group/icon-button-group'
+import { IconButton } from '../../../primitives/icon-button/icon-button'
+import { Icon } from '../../../primitives/icon/icon'
 import { schemaTreeStyles } from '../schema-tree.css'
 import { toggleTargetFor } from '../utils/toggle-target'
 import type { FlatRow } from '../utils/tree-utils'

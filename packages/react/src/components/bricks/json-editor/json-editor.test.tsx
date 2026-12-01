@@ -10,7 +10,6 @@ import { JsonEditor, type JsonEditorProps } from './json-editor'
 
 // CodeMirror's DOM has no roles to query by.
 const viewOf = (root: HTMLElement) => {
-  // eslint-disable-next-line testing-library/no-node-access -- see above
   const dom = root.querySelector<HTMLElement>('.cm-editor')
   const view = dom && EditorView.findFromDOM(dom)
   if (!view) throw new Error('no view')
@@ -54,7 +53,6 @@ describe('JsonEditor', () => {
           'Not a style. Use camelCase, PascalCase, snake_case or UPPER_CASE.',
       },
     ])
-    // eslint-disable-next-line testing-library/no-node-access -- see above
     expect(view.dom.querySelector('.cm-sdl-message-danger')).not.toBeNull()
     expect(view.state.doc.toString()).toBe(value)
   })

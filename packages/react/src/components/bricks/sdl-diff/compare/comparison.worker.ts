@@ -6,7 +6,8 @@ import {
 } from './run-comparison'
 
 export type WorkerReply =
-  { result: ComparisonResult } | { details: DiffDetails }
+  | { result: ComparisonResult }
+  | { details: DiffDetails }
 
 const reply = (message: WorkerReply, transfer: Transferable[] = []) =>
   postMessage(message, { transfer })

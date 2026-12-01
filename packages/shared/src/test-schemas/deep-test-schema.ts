@@ -1,4 +1,4 @@
-/* eslint-disable @typescript-eslint/no-non-null-assertion --
+/* oxlint-disable typescript/no-non-null-assertion --
    generated fixture: every array index below is modulo-bounded against
    `nodes`, which is fully populated before any field thunk runs, so it is in
    range by construction. noUncheckedIndexedAccess can't see that. */
@@ -431,14 +431,14 @@ const SubscriptionType = new GraphQLObjectType({
       args: { filter: { type: NodeFilter } },
       // Yield keyed by field name so the default resolver picks it up, matching
       // the other fixture schemas.
-      // eslint-disable-next-line @typescript-eslint/require-await
+      // oxlint-disable-next-line typescript/require-await
       subscribe: async function* () {
         for (let k = 0; k < 3; k++) yield { nodeChanged: stub('Node0', k) }
       },
     },
     payloadStream: {
       type: new GraphQLNonNull(NodePayload),
-      // eslint-disable-next-line @typescript-eslint/require-await
+      // oxlint-disable-next-line typescript/require-await
       subscribe: async function* () {
         for (const name of PAYLOAD_NAMES) yield { payloadStream: stub(name) }
       },

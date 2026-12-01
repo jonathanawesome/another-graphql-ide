@@ -120,7 +120,6 @@ describe('SchemaTree', () => {
     const rows = () => screen.getAllByRole('treeitem')
     // Roving tabindex is defined by what holds focus, and testing-library has
     // no query for that (nor is jest-dom's toHaveFocus available here).
-    // eslint-disable-next-line testing-library/no-node-access
     const focused = () => document.activeElement as HTMLElement
     const nameOf = (row: HTMLElement) => row.textContent.trim()
     const press = (key: string) => fireEvent.keyDown(focused(), { key })

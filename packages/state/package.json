@@ -7,7 +7,6 @@
     ".": "./src/index.ts"
   },
   "scripts": {
-    "lint": "eslint .",
     "types": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest"
@@ -16,7 +15,7 @@
     "graphql": "^16"
   },
   "dependencies": {
-    "@another-graphql-ide/eslint-config": "workspace:*",
+    "@another-graphql-ide/oxlint-config": "workspace:*",
     "@graphql-tools/executor": "1.5.7",
     "@graphql-tools/executor-http": "3.3.0",
     "@graphql-tools/utils": "11.2.2",

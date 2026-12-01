@@ -21,7 +21,6 @@ const OperationEditor = (
 
 // CodeMirror's DOM has no roles to query by.
 const find = (root: HTMLElement, selector: string) =>
-  // eslint-disable-next-line testing-library/no-node-access -- see above
   root.querySelector(selector)
 
 const content = (root: HTMLElement) => find(root, '.cm-content')

@@ -11,11 +11,9 @@ import { SdlViewer } from './sdl-viewer'
 
 // CodeMirror's DOM has no roles to query by.
 const find = (root: HTMLElement, selector: string) =>
-  // eslint-disable-next-line testing-library/no-node-access -- see above
   root.querySelector(selector)
 
 const findAll = (root: HTMLElement, selector: string) =>
-  // eslint-disable-next-line testing-library/no-node-access -- see above
   root.querySelectorAll(selector)
 
 const text = (root: HTMLElement) => find(root, '.cm-content')?.textContent
@@ -77,7 +75,6 @@ describe('SdlViewer', () => {
     const shown = (root: HTMLElement, selector: string) =>
       [...findAll(root, selector)].filter(
         element =>
-          // eslint-disable-next-line testing-library/no-node-access -- see above
           !element.closest<HTMLElement>('.cm-gutterElement')?.style.visibility
       )
 

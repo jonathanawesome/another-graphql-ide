@@ -1,0 +1,27 @@
+{
+  "name": "@another-graphql-ide/oxlint-config",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.ts",
+    "./react": "./react.ts",
+    "./node": "./node.ts"
+  },
+  "files": [
+    "index.ts",
+    "react.ts",
+    "node.ts"
+  ],
+  "scripts": {
+    "types": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "oxlint": "^1"
+  },
+  "devDependencies": {
+    "@another-graphql-ide/tsconfig": "workspace:*",
+    "oxlint": "catalog:",
+    "typescript": "catalog:"
+  }
+}

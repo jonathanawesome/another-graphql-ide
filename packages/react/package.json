@@ -14,7 +14,6 @@
     "*.css"
   ],
   "scripts": {
-    "lint": "eslint .",
     "types": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
@@ -26,7 +25,7 @@
     "react-dom": "^19"
   },
   "dependencies": {
-    "@another-graphql-ide/eslint-config": "workspace:*",
+    "@another-graphql-ide/oxlint-config": "workspace:*",
     "@another-graphql-ide/shared": "workspace:*",
     "@another-graphql-ide/state": "workspace:*",
     "@another-graphql-ide/style": "workspace:*",

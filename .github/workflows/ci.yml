@@ -11,7 +11,7 @@ concurrency:
 
 jobs:
   static:
-    name: lint / prettier / types
+    name: lint / format / types
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -26,8 +26,8 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
-      - name: Prettier
-        run: pnpm prettier:check
+      - name: Format
+        run: pnpm format:check
 
       # keep going so one failure doesn't hide the rest
       - name: Lint

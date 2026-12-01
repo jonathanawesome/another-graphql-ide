@@ -10,7 +10,6 @@ import { SdlDiff, type SdlDiffProps } from './sdl-diff'
 
 // CodeMirror's DOM has no roles to query by.
 const findAll = (root: HTMLElement, selector: string) => [
-  // eslint-disable-next-line testing-library/no-node-access -- see above
   ...root.querySelectorAll(selector),
 ]
 

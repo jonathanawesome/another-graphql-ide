@@ -2,8 +2,8 @@ import { setSearchQuery } from '@codemirror/search'
 import { EditorView } from '@codemirror/view'
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
 
-import { Icon } from '../../primitives/icon/icon'
 import { IconButton } from '../../primitives/icon-button/icon-button'
+import { Icon } from '../../primitives/icon/icon'
 
 import { findMatches, queryFor, type FindStore } from './find'
 import { findBarStyles as styles } from './find-bar.css'
@@ -209,7 +209,7 @@ export const FindBar = ({
         <input
           className={styles.input}
           // CodeMirror's Cmd/Ctrl-F focuses the panel element with this attribute.
-          // eslint-disable-next-line react/no-unknown-property -- see above
+          // oxlint-disable-next-line react/no-unknown-property -- see above
           main-field="true"
           type="text"
           autoComplete="off"
