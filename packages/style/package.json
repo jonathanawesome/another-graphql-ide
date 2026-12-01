@@ -8,12 +8,10 @@
     "./global.css": "./src/global-styles.css.ts"
   },
   "scripts": {
-    "lint": "eslint .",
-    "lint:fix": "eslint . --fix",
     "types": "tsc --noEmit"
   },
   "dependencies": {
-    "@another-graphql-ide/eslint-config": "workspace:*",
+    "@another-graphql-ide/oxlint-config": "workspace:*",
     "@vanilla-extract/css": "catalog:",
     "@vanilla-extract/recipes": "catalog:",
     "@vanilla-extract/sprinkles": "catalog:"

@@ -6,15 +6,16 @@
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",
-    "lint": "turbo run lint",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
     "types": "turbo run types",
     "test": "turbo run test",
     "test:watch": "turbo run test:watch",
     "preview": "pnpm --filter foundry dev",
     "preview:build": "pnpm --filter foundry build",
-    "preview:serve": "pnpm --filter foundry preview",
-    "prettier:check": "pnpm prettier --check --cache ./",
-    "prettier:write": "pnpm prettier --write --cache ./"
+    "preview:serve": "pnpm --filter foundry preview"
   },
   "keywords": [
     "graphql",
@@ -29,9 +30,10 @@
     "@types/node": "24.13.3",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
-    "eslint": "catalog:",
     "graphql": "catalog:",
-    "prettier": "3.9.5",
+    "oxfmt": "catalog:",
+    "oxlint": "catalog:",
+    "oxlint-tsgolint": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
     "turbo": "2.10.5",
@@ -40,12 +42,6 @@
   "pnpm": {
     "overrides": {
       "graphql": "16.14.2"
-    },
-    "peerDependencyRules": {
-      "allowedVersions": {
-        "eslint-plugin-react>eslint": "10",
-        "eslint-plugin-jsx-a11y>eslint": "10"
-      }
     }
   }
 }

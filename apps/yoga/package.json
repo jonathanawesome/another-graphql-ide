@@ -4,11 +4,10 @@
   "type": "module",
   "scripts": {
     "dev": "tsx ./src/index.ts",
-    "lint": "eslint .",
     "types": "tsc --noEmit"
   },
   "devDependencies": {
-    "@another-graphql-ide/eslint-config": "workspace:*",
+    "@another-graphql-ide/oxlint-config": "workspace:*",
     "@another-graphql-ide/shared": "workspace:*",
     "@another-graphql-ide/tsconfig": "workspace:*",
     "@graphql-yoga/plugin-defer-stream": "3.21.2",
